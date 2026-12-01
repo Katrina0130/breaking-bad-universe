@@ -1,0 +1,32 @@
+{
+  "characters": [
+    {"id":"walter","name":"Walter White","alias":"Heisenberg","type":"chemist","series":"breaking-bad","status":"Deceased","firstAppearance":"Pilot · S01E01","description":"A chemistry teacher whose secret empire remakes his family life and the Albuquerque underworld."},
+    {"id":"jesse","name":"Jesse Pinkman","alias":"Cap’n Cook","type":"chemist","series":"breaking-bad","status":"Unknown","firstAppearance":"Pilot · S01E01","description":"Walter’s former student and partner, caught between survival, loyalty, and conscience."},
+    {"id":"skyler","name":"Skyler White","alias":"","type":"family","series":"breaking-bad","status":"Alive","firstAppearance":"Pilot · S01E01","description":"Walter’s wife, whose sharp instincts draw her into the consequences of his double life."},
+    {"id":"hank","name":"Hank Schrader","alias":"","type":"law-enforcement","series":"breaking-bad","status":"Deceased","firstAppearance":"Pilot · S01E01","description":"A DEA agent and Walter’s brother-in-law, pursuing the blue meth case without knowing how close it is."},
+    {"id":"saul","name":"Saul Goodman","alias":"Jimmy McGill","type":"lawyer","series":"both","status":"Incarcerated","firstAppearance":"Better Call Saul · S02E08","description":"A resourceful lawyer whose professional reinvention connects the two series."},
+    {"id":"mike","name":"Mike Ehrmantraut","alias":"","type":"underworld","series":"both","status":"Deceased","firstAppearance":"Breaking Bad · S02E13","description":"A methodical fixer whose work spans the cartel, Gus Fring, and the law office of Saul Goodman."},
+    {"id":"gus","name":"Gus Fring","alias":"","type":"underworld","series":"both","status":"Deceased","firstAppearance":"Breaking Bad · S02E11","description":"A disciplined businessman who conceals a sophisticated criminal operation behind Los Pollos Hermanos."},
+    {"id":"kim","name":"Kim Wexler","alias":"","type":"lawyer","series":"better-call-saul","status":"Alive","firstAppearance":"Uno · S01E01","description":"A gifted attorney and Jimmy’s closest collaborator, shaped by ambition and moral consequence."},
+    {"id":"nacho","name":"Nacho Varga","alias":"","type":"underworld","series":"better-call-saul","status":"Deceased","firstAppearance":"Uno · S01E01","description":"A capable operator who tries to protect his father while navigating cartel power."},
+    {"id":"tuco","name":"Tuco Salamanca","alias":"","type":"underworld","series":"both","status":"Incarcerated","firstAppearance":"Breaking Bad · S01E06","description":"A volatile Salamanca enforcer whose violence makes him dangerous to allies and rivals alike."}
+  ],
+  "relationships": [
+    {"id":"r1","source":"walter","target":"jesse","type":"partnership","since":2008,"until":2010,"label":"partners"},
+    {"id":"r2","source":"walter","target":"skyler","type":"family","since":2008,"until":2010,"label":"married"},
+    {"id":"r3","source":"walter","target":"hank","type":"family","since":2008,"until":2010,"label":"brothers-in-law"},
+    {"id":"r4","source":"walter","target":"saul","type":"professional","since":2009,"until":2010,"label":"attorney / client"},
+    {"id":"r5","source":"jesse","target":"saul","type":"professional","since":2009,"until":2010,"label":"client"},
+    {"id":"r6","source":"saul","target":"mike","type":"professional","since":2009,"until":2010,"label":"fixer referrals"},
+    {"id":"r7","source":"mike","target":"gus","type":"professional","since":2004,"until":2009,"label":"employer / operative"},
+    {"id":"r8","source":"walter","target":"gus","type":"rivalry","since":2009,"until":2010,"label":"rivals"},
+    {"id":"r9","source":"jesse","target":"gus","type":"conflict","since":2009,"until":2010,"label":"coercion"},
+    {"id":"r10","source":"kim","target":"saul","type":"romance","since":2002,"until":2010,"label":"partners"},
+    {"id":"r11","source":"kim","target":"mike","type":"professional","since":2003,"until":2004,"label":"investigation"},
+    {"id":"r12","source":"nacho","target":"mike","type":"professional","since":2002,"until":2004,"label":"allies"},
+    {"id":"r13","source":"nacho","target":"tuco","type":"conflict","since":2002,"until":2004,"label":"under pressure"},
+    {"id":"r14","source":"mike","target":"tuco","type":"conflict","since":2002,"until":2004,"label":"enemies"},
+    {"id":"r15","source":"saul","target":"tuco","type":"professional","since":2002,"until":2004,"label":"defense attorney"},
+    {"id":"r16","source":"gus","target":"tuco","type":"rivalry","since":2004,"until":2009,"label":"cartel rivals"}
+  ]
+}

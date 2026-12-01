@@ -1,0 +1,26 @@
+﻿
+> breaking-bad-universe@0.1.0 dev
+> vite --port 5177
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m946[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5177[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m13:59:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles.css[22m
+[2m13:59:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles.css[22m
+[2m13:59:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles.css[22m
+[2m14:00:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css, /src/components/SiteLayout.tsx, /src/pages/ModulePage.tsx, /src/pages/Home.tsx[22m
+[2m14:00:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:00:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:00:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:00:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:00:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:01:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:02:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css[22m
+[2m14:03:12[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m14:04:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m14:05:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/CharacterNetwork.tsx, /src/styles.css[22m
+[2m17:17:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles.css[22m
+[2m17:19:56[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33mvis-data/peer, vis-timeline/peer[32m[39m
+[2m17:19:56[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
