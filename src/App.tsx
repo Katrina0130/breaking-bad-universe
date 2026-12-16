@@ -10,6 +10,7 @@ import { lazy, Suspense } from 'react';
 import locationsData from './data/locations.json'
 import peopleData from './data/character-network.json'
 const TextExplorer = lazy(() => import('./pages/TextExplorer'));
+const ResearchInsights = lazy(() => import('./pages/ResearchInsights'));
 
 type SourceItem = {
   label?: string;
@@ -51,6 +52,7 @@ export default function App() {
         <Route path="timeline" element={<TimelinePage />} />
         <Route path="identity" element={<IdentityLab />} />
         <Route path="texts" element={<Suspense fallback={<div className="loading-screen">Loading Text Explorer...</div>}><TextExplorer /></Suspense>} />
+        <Route path="insights" element={<Suspense fallback={<div className="loading-screen">Loading Research Insights...</div>}><ResearchInsights /></Suspense>} />
         <Route path="map" element={
           <Suspense fallback={<MapLoading />}>
             <GeographicMap locations={mappedLocations} peopleData={peopleData} />
